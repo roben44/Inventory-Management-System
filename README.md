@@ -7,7 +7,6 @@ A minimalist frontend inventory management system built with **HTML, CSS, and Ja
 - Add items with names and quantities
 - Delete items easily
 - Fully frontend—no backend or database required
-- Great starting point for learning web development
 
 ## Getting Started
 
